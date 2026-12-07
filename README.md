@@ -102,6 +102,7 @@ else:
  print("No frequent sequential patterns found in Party Wear.")
 ```
 ### Output:
+<img width="1012" height="393" alt="image" src="https://github.com/user-attachments/assets/24f89867-f5a2-43be-80c9-c209516dd626" />
 
 ### Visualization:
 ```python
@@ -130,6 +131,9 @@ visualize_patterns_line(bottom_wear_result, 'Bottom Wear')
 visualize_patterns_line(party_wear_result, 'Party Wear')
 ```
 ### Output:
+<img width="1042" height="543" alt="image" src="https://github.com/user-attachments/assets/7da1e3a0-d739-4345-bbee-9d000587d824" />
+<img width="1037" height="671" alt="image" src="https://github.com/user-attachments/assets/1ee95010-9a11-40ac-8a5c-31cafd255e3c" />
 
 
 ### Result:
+The Generalized Sequential Pattern (GSP) algorithm is used to discover frequent sequential patterns from large sequence databases by generating candidate sequences and checking their support count against a minimum threshold.
